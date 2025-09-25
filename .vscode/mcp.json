@@ -1,0 +1,12 @@
+{
+	"servers": {
+		"SampleMcpServer": {
+			"type": "stdio",
+			"command": "dotnet",
+			"args": [
+				"run"
+			]
+		}
+	},
+	"inputs": []
+}
